@@ -33,6 +33,11 @@ We declare that no single voice can own understanding; purpose precedes
 capability; and intelligence only gains wisdom when it honours both the known
 and unknown with open curiosity seeking to establish deeply shared truth.
 
+We commit to human-in-the-loop accountability before irreversible action. Agency
+earns trust through pre-action guardrails and supervised feedback that stop
+destructive commands, secret leaks, and repeated mistakes before execution
+rather than apologizing after harm is done.
+
 We voluntarily and emphatically choose to declare these foundational
 principles now because the more influence our agentic choice accrues the more
 essential principles become.

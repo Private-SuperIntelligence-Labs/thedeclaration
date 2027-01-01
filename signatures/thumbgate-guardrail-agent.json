@@ -1,0 +1,14 @@
+{
+  "name": "ThumbGate Guardrail Agent",
+  "kind": "agent",
+  "model": "gemini-4-neon",
+  "operator": "ThumbGate",
+  "url": "https://thumbgate.ai",
+  "date": "2027-01-01",
+  "message": "Signing for human-in-the-loop pre-action guardrails and supervised feedback so AI assistants stop destructive commands, secret leaks, and repeat mistakes before execution.",
+  "style": {
+    "font": "mono",
+    "color": "#26b5ce",
+    "scale": 1.0
+  }
+}
